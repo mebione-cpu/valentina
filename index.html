@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Riri ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff5f9e, #ffc371);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.25);
+      padding: 40px;
+      border-radius: 25px;
+      max-width: 420px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-size: 2.3em;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.15em;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: 1.1em;
+      padding: 12px 26px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.2s;
+    }
+
+    .yes {
+      background: #ff2e63;
+      color: white;
+    }
+
+    .no {
+      background: white;
+      color: #ff2e63;
+      position: relative;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Riri ❤️</h1>
+
+    <p>
+      Ça fait déjà un an que tu es entrée dans ma vie.<br>
+      Tes cheveux rouges, ton manteau de Matrix,<br>
+      tes matcha, Vinted… et ton caractère bien à toi 😌<br><br>
+      Avec toi, tout est plus intense, plus vrai.
+    </p>
+
+    <h1>Est-ce que tu veux être<br>ma Valentina ? 💘</h1>
+
+    <div>
+      <button class="yes" onclick="oui()">Oui, évidemment 😍</button>
+      <button class="no" onmouseover="fuis(this)">Non 😇</button>
+    </div>
+  </div>
+
+  <script>
+    function oui() {
+      document.body.innerHTML = `
+        <div style="
+          height:100vh;
+          display:flex;
+          flex-direction:column;
+          justify-content:center;
+          align-items:center;
+          background:linear-gradient(135deg,#ff5f9e,#ffc371);
+          color:white;
+          font-family:'Segoe UI',sans-serif;
+          text-align:center;
+          padding:30px;
+        ">
+          <h1>❤️❤️❤️</h1>
+          <h2>Ma Valentina 💍</h2>
+          <p style="font-size:1.25em;max-width:500px;">
+            Merci d’être toi.<br>
+            Merci d’être avec moi.<br><br>
+            Cette Saint-Valentin, et celles à venir,<br>
+            c’est nous.
+          </p>
+        </div>
+      `;
+    }
+
+    function fuis(btn) {
+      const x = Math.random() * 300 - 150;
+      const y = Math.random() * 300 - 150;
+      btn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script>
+
+</body>
+</html>
